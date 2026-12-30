@@ -1,0 +1,23 @@
+# Local runs and downloads
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+.claude/
+.mcp.json
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+*.gguf
+*.safetensors
+*.pth
+*.ckpt
+ComfyUI/
+models/
+uploads/
+pose_results*/
+pose_zip/
+gradio_cached_examples/
